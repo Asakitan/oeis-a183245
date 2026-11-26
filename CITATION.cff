@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this public proof using the versioned report below."
+title: 'Far-displaced permutations by two half-block matchings'
+authors:
+  - family-names: "Chain.Ren"
+version: "1.0.0"
+date-released: '2026-11-27'
+license: MIT
+url: https://github.com/Asakitan/oeis-a183245/releases/tag/proof-v1.0.0
+repository-code: https://github.com/Asakitan/oeis-a183245
+preferred-citation:
+  type: report
+  title: 'Far-displaced permutations by two half-block matchings'
+  authors:
+    - family-names: "Chain.Ren"
+  version: "1.0.0"
+  year: 2026
+  url: https://github.com/Asakitan/oeis-a183245/blob/proof-v1.0.0/PROOF.md
